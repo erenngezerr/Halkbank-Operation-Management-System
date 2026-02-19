@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Halkbank.OperationManagement.Business/Halkbank.OperationManagement.Business.csproj" Id="6b2e6344-53f4-4fec-93a8-6ad43e39c63f" />
+  <Project Path="Halkbank.OperationManagement.DataAccess/Halkbank.OperationManagement.DataAccess.csproj" Id="0a1efc57-1407-481f-bdb9-ad42fbb8fe9d" />
+  <Project Path="Halkbank.OperationManagement.Entities/Halkbank.OperationManagement.Entities.csproj" Id="46802873-881d-4978-affa-13985730923f" />
+  <Project Path="Halkbank.OperationManagement.UI/Halkbank.OperationManagement.UI.csproj" Id="79eeba70-13df-41d4-b014-7e113743a2ba" />
+</Solution>
