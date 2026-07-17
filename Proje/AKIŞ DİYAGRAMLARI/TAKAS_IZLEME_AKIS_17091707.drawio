@@ -1,0 +1,136 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="8DqTxxrilUCI8SnafAwz">
+    <mxGraphModel dx="1562" dy="867" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="opKeKc3J20887T6Wqw17-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;fontStyle=1" value="&amp;nbsp; İS2" vertex="1">
+          <mxGeometry height="60" width="440" x="550" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="opKeKc3J20887T6Wqw17-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;align=left;fontStyle=1" value="&amp;nbsp; &lt;span&gt;HK4&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="440" x="550" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="opKeKc3J20887T6Wqw17-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;align=left;fontStyle=1" value="&amp;nbsp; &lt;span&gt;Bİ6&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="440" x="550" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="opKeKc3J20887T6Wqw17-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;align=left;fontStyle=1" value="&amp;nbsp; &lt;span&gt;HK3&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="440" x="550" y="360.5" as="geometry" />
+        </mxCell>
+        <mxCell id="opKeKc3J20887T6Wqw17-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;align=left;fontStyle=1" value="&amp;nbsp; &lt;span&gt;Bİ5&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="440" x="550" y="260.5" as="geometry" />
+        </mxCell>
+        <mxCell id="opKeKc3J20887T6Wqw17-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;align=left;fontStyle=1" value="&amp;nbsp; &lt;span&gt;Bİ4&lt;/span&gt;" vertex="1">
+          <mxGeometry height="69.5" width="450" x="550" y="160.5" as="geometry" />
+        </mxCell>
+        <mxCell id="opKeKc3J20887T6Wqw17-14" edge="1" parent="1" source="opKeKc3J20887T6Wqw17-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=12;fontColor=default;fontStyle=1" target="opKeKc3J20887T6Wqw17-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="opKeKc3J20887T6Wqw17-15" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fontStyle=1" value="Kullanıcı Müşteri Numarası ve Filtreleri Girer" vertex="1">
+          <mxGeometry height="69.5" width="150" x="755" y="160.5" as="geometry" />
+        </mxCell>
+        <mxCell id="opKeKc3J20887T6Wqw17-16" edge="1" parent="1" source="opKeKc3J20887T6Wqw17-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=12;fontColor=default;fontStyle=1" target="opKeKc3J20887T6Wqw17-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="opKeKc3J20887T6Wqw17-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1" value="Kullanıcı LİSTELE Butonuna Basar" vertex="1">
+          <mxGeometry height="60" width="120" x="770" y="260.5" as="geometry" />
+        </mxCell>
+        <mxCell id="opKeKc3J20887T6Wqw17-18" edge="1" parent="1" source="opKeKc3J20887T6Wqw17-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;fontStyle=1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="670.04" y="140.53999999999996" />
+            </Array>
+            <mxPoint x="830" y="140.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="opKeKc3J20887T6Wqw17-19" edge="1" parent="1" source="opKeKc3J20887T6Wqw17-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;fontStyle=1" target="opKeKc3J20887T6Wqw17-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="opKeKc3J20887T6Wqw17-20" connectable="0" parent="opKeKc3J20887T6Wqw17-19" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontFamily=Helvetica;fontColor=default;fontStyle=1" value="YOK" vertex="1">
+          <mxGeometry relative="1" x="-0.2318" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="opKeKc3J20887T6Wqw17-21" parent="1" style="rhombus;whiteSpace=wrap;html=1;fontStyle=1" value="Hata Var Mı?" vertex="1">
+          <mxGeometry height="80" width="80" x="790" y="360.5" as="geometry" />
+        </mxCell>
+        <mxCell id="opKeKc3J20887T6Wqw17-42" edge="1" parent="1" source="opKeKc3J20887T6Wqw17-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;" target="opKeKc3J20887T6Wqw17-28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="opKeKc3J20887T6Wqw17-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1" value="Müşterinin Takas Bilgileri Tabloya Dolar" vertex="1">
+          <mxGeometry height="60" width="120" x="770" y="480.5" as="geometry" />
+        </mxCell>
+        <mxCell id="opKeKc3J20887T6Wqw17-26" edge="1" parent="1" source="opKeKc3J20887T6Wqw17-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;fontStyle=1" target="opKeKc3J20887T6Wqw17-30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="opKeKc3J20887T6Wqw17-27" connectable="0" parent="opKeKc3J20887T6Wqw17-26" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontFamily=Helvetica;fontColor=default;fontStyle=1" value="HAYIR" vertex="1">
+          <mxGeometry relative="1" x="0.754" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="opKeKc3J20887T6Wqw17-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1" value="Kullanıcı &#39;Rapor Al&#39; Butonuna Basar" vertex="1">
+          <mxGeometry height="60" width="120" x="770" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="opKeKc3J20887T6Wqw17-29" edge="1" parent="1" source="opKeKc3J20887T6Wqw17-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=12;fontColor=default;fontStyle=1" target="opKeKc3J20887T6Wqw17-31">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="opKeKc3J20887T6Wqw17-30" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1" value="Kullanıcıya Tablolardaki Veriler PDF Formatında Raporlanır" vertex="1">
+          <mxGeometry height="60" width="120" x="770" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="opKeKc3J20887T6Wqw17-31" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1" value="Bitiş" vertex="1">
+          <mxGeometry height="80" width="120" x="770" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="opKeKc3J20887T6Wqw17-32" edge="1" parent="1" source="opKeKc3J20887T6Wqw17-39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;fontStyle=1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="680.04" y="550.54" />
+            </Array>
+            <mxPoint x="829.9999999999998" y="550.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="opKeKc3J20887T6Wqw17-33" parent="1" style="rhombus;whiteSpace=wrap;html=1;fontStyle=1" value="Hata Var mı?" vertex="1">
+          <mxGeometry height="80" width="80" x="790" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="opKeKc3J20887T6Wqw17-34" edge="1" parent="1" source="opKeKc3J20887T6Wqw17-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;fontStyle=1" target="opKeKc3J20887T6Wqw17-36" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="670.04" y="400.53999999999996" />
+            </Array>
+            <mxPoint x="790" y="400.5" as="sourcePoint" />
+            <mxPoint x="830" y="140.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="opKeKc3J20887T6Wqw17-35" connectable="0" parent="opKeKc3J20887T6Wqw17-34" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Helvetica;fontSize=12;fontColor=default;labelBackgroundColor=#F8CECC;fontStyle=1" value="EVET" vertex="1">
+          <mxGeometry relative="1" x="-0.8643" y="-2" as="geometry">
+            <mxPoint x="-47" y="2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="opKeKc3J20887T6Wqw17-36" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1" value="Kullanıcının Karşısına İlgili Hatanın Uyarısı Çıkar" vertex="1">
+          <mxGeometry height="60" width="120" x="610" y="260.5" as="geometry" />
+        </mxCell>
+        <mxCell id="opKeKc3J20887T6Wqw17-37" edge="1" parent="1" source="opKeKc3J20887T6Wqw17-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;entryX=0.5;entryY=1;entryDx=0;entryDy=0;fontStyle=1" target="opKeKc3J20887T6Wqw17-39" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="680.04" y="720.04" />
+            </Array>
+            <mxPoint x="790" y="720" as="sourcePoint" />
+            <mxPoint x="680" y="650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="opKeKc3J20887T6Wqw17-38" connectable="0" parent="opKeKc3J20887T6Wqw17-37" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Helvetica;fontSize=12;labelBackgroundColor=#f8cecc;labelBorderColor=none;fontStyle=1" value="EVET" vertex="1">
+          <mxGeometry relative="1" x="-0.6072" y="1" as="geometry">
+            <mxPoint x="-13" y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="opKeKc3J20887T6Wqw17-39" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1" value="Kullanıcının Karşısına İlgili Hatanın Uyarısı Çıkar" vertex="1">
+          <mxGeometry height="60" width="120" x="620" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="opKeKc3J20887T6Wqw17-40" edge="1" parent="1" source="opKeKc3J20887T6Wqw17-41" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontFamily=Helvetica;fontSize=12;fontColor=default;fontStyle=1" target="opKeKc3J20887T6Wqw17-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="opKeKc3J20887T6Wqw17-41" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontStyle=1" value="Başla" vertex="1">
+          <mxGeometry height="80" width="120" x="770" y="40" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
